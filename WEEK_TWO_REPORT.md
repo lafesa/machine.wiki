@@ -1,4 +1,4 @@
-                                  ##  ParrotAilPT-2018:WEEK TWO PROGRESS REPORT ## 
+                            ##  ParrotAilPT-2018:WEEK TWO PROGRESS REPORT ## 
  On this week i learn fundamental concept of deep learning which includes the following aspects:
                              
 
