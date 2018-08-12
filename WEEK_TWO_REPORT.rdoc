@@ -17,7 +17,7 @@ On this i learn two technique that help you to improve performance and stability
                                   1.Regularization
                                   2.Batch-Normalization
                          4.Deep learning architecture
- On this i understand how convolution neural network and recurrent neural network architecture are differ and why RNN is suitable for long item dimension and sequence data rather than CNN.
+ On this i understand how convolution neural network and recurrent neural network architecture are differ and how it work and why RNN is suitable for long item dimension and sequence data rather than CNN.
  
   Challenge i face on this it need alot of mathematical concept and to understand basics hint of pytorch in order to be competence.
  Generally:This is best IPT because it can help me to solve different problem.
