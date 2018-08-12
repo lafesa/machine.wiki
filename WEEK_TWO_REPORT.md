@@ -2,13 +2,13 @@
  On this week i learn fundamental concept of deep learning which includes the following aspects:
                              
 
-                            1.Introduction 
+                                    1.Introduction 
  On this i understand the difference between machine learning and deep learning, why we use deep learning rather than machine learning to solve different problem that surround our environment. 
 And how deep learning works and how i can use activation function to transform linear function to non-linearity.
 And i was achieve this through reading book  and sambaiga notes on gitlab ParrotAilPT-2018 group that concern deep learning concept.
                   
 
-                           2.Training deep neural network 
+                                      2.Training deep neural network 
   On this i understand how to train deep neural network and which things i can consider to minimize loss function in both binary and multiclass classification and which activation function i can use on both binary and multiclass classification. In binary will define loss function by(Binary Cross Entropy) and multiclass(cross entropy loss) .Also i compute gradient by using(Backpropagation) and to solve optimization problem that can help me to optimize my model and how i can use momentum to accelerate SGD optimizer to attain global minima.
  Generally on this DDN we deals on three step for formulating ML problem which are:  
 
@@ -17,16 +17,16 @@ And i was achieve this through reading book  and sambaiga notes on gitlab Parrot
                                   3.Optimize
                   
     
-                         3.Deep learning techniques
+                                        3.Deep learning techniques
 On this i learn two technique that help you to improve performance and stability of deep learning network which are:
                                   
                                   1.Regularization
                                   2.Batch-Normalization
 
-                         4.Deep learning architecture
+                                         4.Deep learning architecture
  On this i understand how convolution neural network and recurrent neural network architecture are differ and how it work and why RNN is suitable for long item dimension and sequence data rather than CNN.The following are explanation of that architecture:
                             
-                          Convolution neural network
+                                          Convolution neural network
 CNN implementation on this we use pytorch to build convolution neural network procedure to follow when you build CNN by using pytorch:
                      
                       1.You must import all necessary libraries and modules that you want to use.
@@ -47,7 +47,7 @@ CNN implementation on this we use pytorch to build convolution neural network pr
                    
 
 
-                      5.Sequence modelling
+                                               5.Sequence modelling
 On this i understand the requirement for model sequence which are:
                 
                           1.it deals with variable-length sequence and maintain sequence.
@@ -56,7 +56,7 @@ On this i understand the requirement for model sequence which are:
 Something i noted RNN i s the family of sequence modelling because it contain all information about past sequence.
 Sequence modelling also include back propagation through time.
 
-                          Back propagation through time
+                                                Back propagation through time
 On this i understand how back propagation can solving vanishing and exploding gradient problem and how to address them.
                            Vanishing gradient problem are address by using:
 
