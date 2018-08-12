@@ -1,0 +1,24 @@
+                   ParrotAilPT-2018:WEEK TWO PROGRESS REPORT
+ On this week i learn fundamental concept of deep learning which includes the following aspects:
+                   1.Introduction 
+ On this i understand the difference between machine learning and deep learning,why we use deep learning rather than machine learning to solve different problem that surround our environment. 
+And how deep learning works and how i can use activation function to transform linear function to non-linearity.
+And i was achieve this through reading book  and sambaiga notes on gitlab ParrotAilPT-2018 group that concern deep learning concept.
+                    2.Training deep neural network 
+  On this i understand how to train deep neural network and which things i can consider to minimize loss function in both binary and multiclass classification and which activation function i can use on both binary and multiclass classification. In binary will define loss function by(Binary Cross Entropy) and multiclass(cross entropy loss) .
+Also i compute gradient by using(Backpropagation) and to solve optimization problem that can help me to optimize my model and how i can use momentum to accelerate SGD optimizer to attain global minima.
+  Generally on this DDN we deals on three step for formulating ML problem which are:
+                                  1.Hypothesis
+                                  2.loss function
+                                  3.Optimize
+                      
+                        3.Deep learning techniques
+On this i learn two technique that help you to improve performance and stability of deep learning network which are:
+                                  1.Regularization
+                                  2.Batch-Normalization
+                         4.Deep learning architecture
+ On this i understand how convolution neural network and recurrent neural network architecture are differ and why RNN is suitable for long item dimension and sequence data rather than CNN.
+ 
+  Challenge i face on this it need alot of mathematical concept and to understand basics hint of pytorch in order to be competence.
+ Generally:This is best IPT because it can help me to solve different problem.
+
