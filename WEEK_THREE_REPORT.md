@@ -28,8 +28,8 @@ In this we assume that the user's interest of the past can be future.
                        User-item interactions
 
  This deals with information such as sales, which product needed more by user.
-  Example:Collaborative filters in this we assume that interest of one user's also can be interest of other's.
-  To minimize the challenge of recommender types we can use hybrid system which combine all type of recommender.
+ Example:Collaborative filters in this we assume that interest of one user's also can be interest of other's.
+ To minimize the challenge of recommender types we can use hybrid system which combine all type of recommender.
  
 collaborative filters achieve this goals by using two method:
 
